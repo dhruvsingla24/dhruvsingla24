@@ -74,7 +74,7 @@
 
 ## 🐍 Contribution Snake
 
-![Snake animation](https://raw.githubusercontent.com/dhruvsingla24/dhruvsingla24/output/github-contribution-grid-snake-dark.svg)
+![Contribution Snake](https://raw.githubusercontent.com/dhruvsingla24/dhruvsingla24/output/github-contribution-grid-snake-dark.svg)
 
 ---
 
