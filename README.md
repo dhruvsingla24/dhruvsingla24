@@ -36,12 +36,6 @@
 
 ---
 
-## 📈 Contribution Activity
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=dhruvsingla24&theme=tokyo-night&hide_border=true)
-
----
-
 ## 🧩 LeetCode Statistics
 
 <p align="center">
