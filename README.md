@@ -44,7 +44,15 @@
 
 ## 🧩 LeetCode Statistics
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/dhruvsingla24?theme=dark&font=Baloo&ext=heatmap)](https://leetcode.com/u/dhruvsingla24/)
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/dhruvsingla24?theme=dark&ext=heatmap" alt="LeetCode Heatmap" />
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/dhruvsingla24/">
+    Visit My LeetCode Profile
+  </a>
+</p>
 
 ---
 
