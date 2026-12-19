@@ -38,9 +38,8 @@
 
 ## 🧩 LeetCode Statistics
 
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/dhruvsingla24?theme=dark&ext=heatmap" alt="LeetCode Heatmap" />
-</p>
+![LeetCode Solved Problems](https://leetcode-calander-svg.vercel.app/dhruvsingla24/problems)
+![LeetCode Heatmap Grid](https://leetcode-calander-svg.vercel.app/dhruvsingla24)
 
 <p align="center">
   <a href="https://leetcode.com/u/dhruvsingla24/">
