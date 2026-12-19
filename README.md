@@ -48,11 +48,27 @@
 
 ---
 
+
 ## 🚀 Featured Projects
 
-[![SpendWise AI](https://github-readme-stats.vercel.app/api/pin/?username=dhruvsingla24&repo=spendwise-ai&theme=tokyonight&hide_border=true)](https://github.com/dhruvsingla24/spendwise-ai)
+<div align="center">
 
-[![ClassPulse](https://github-readme-stats.vercel.app/api/pin/?username=dhruvsingla24&repo=ClassPulse_Hacktober&theme=tokyonight&hide_border=true)](https://github.com/dhruvsingla24/ClassPulse_Hacktober)
+<a href="https://github.com/dhruvsingla24/ClassPulse_Hacktober">
+
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=dhruvsingla24&repo=ClassPulse_Hacktober&theme=tokyonight&hide_border=true" />
+
+</a>
+
+<br/>
+
+<a href="https://github.com/dhruvsingla24/ClassPulse_Hacktober">
+
+**View My ClassPulse Project →**
+
+</a>
+
+</div>
+
 
 ---
 
