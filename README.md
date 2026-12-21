@@ -21,7 +21,7 @@
 ---
 
 ## 🛠️ Tech Stack 
-By Ranjan KUMAR SAHU
+
 
 ![My Skills](https://skillicons.dev/icons?i=java,html,css,js,git,github,vscode&theme=dark)
 
