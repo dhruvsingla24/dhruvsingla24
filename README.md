@@ -42,11 +42,6 @@
 ![LeetCode Solved Problems](https://leetcode-calander-svg.vercel.app/dhruvsingla24/problems)
 ![LeetCode Heatmap Grid](https://leetcode-calander-svg.vercel.app/dhruvsingla24)
 
-<p align="center">
-  <a href="https://leetcode.com/u/dhruvsingla24/">
-    Visit My LeetCode Profile
-  </a>
-</p>
 
 ---
 
